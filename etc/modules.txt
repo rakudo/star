@@ -35,7 +35,7 @@ JSON-Fast                git  https://github.com/timo/json_fast.git             
 # Database interaction
 File-Directory-Tree      git  https://github.com/raku-community-modules/File-Directory-Tree          0.2       
 File-Temp                git  https://github.com/2colours/raku-File-Temp.git                         0.0.12    
-NativeHelpers-Blob       git  https://github.com/salortiz/NativeHelpers-Blob.git                     v0.1.12   
+NativeHelpers-Blob       git  https://github.com/raku-community-modules/NativeHelpers-Blob.git       0.1.13    
 NativeLibs               git  https://github.com/salortiz/NativeLibs.git                             v0.0.9    
 DBIish                   git  https://github.com/raku-community-modules/DBIish.git                   0.6.9     
 
