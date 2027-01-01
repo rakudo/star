@@ -20,7 +20,7 @@ A *user-friendly* distribution of the [Raku programming language](https://raku.o
 ## Docker Image
 
 * Please refer to [Rakudo-Star on Docker Hub](https://hub.docker.com/_/rakudo-star) for an image.
-* Find the related Docker files on the ["Raku Docker" GitHub repository](https://github.com/Raku/docker)
+* Find the related Docker files on the ["Raku Docker" GitHub repository](https://github.com/rakudo/docker)
 
 ## What's in this GIT repo
 
